@@ -9,14 +9,14 @@ export async function generateMetadata(): Promise<Metadata> {
 
   return {
     metadataBase: new URL(`${protocol}://${host}`),
-    title: "Clarity — spending & budgets",
-    description: "A clear, calm workspace for reviewing spending and customizing monthly budgets.",
+    title: "Clarity — private statement budgeting",
+    description: "A local-first workspace for parsing statement PDFs, reviewing spending, and learning your budget categories.",
     openGraph: {
-      title: "Clarity — spending & budgets",
-      description: "Spend with a plan.",
-      images: [{ url: "/og.png", width: 1200, height: 630, alt: "Clarity — Spend with a plan" }],
+      title: "Clarity — private statement budgeting",
+      description: "Your statement data. Your device. Your budget rules.",
+      images: [{ url: "/og-local.png", width: 1536, height: 1024, alt: "Clarity — Your statement. Your device." }],
     },
-    twitter: { card: "summary_large_image", title: "Clarity", description: "Spend with a plan.", images: ["/og.png"] },
+    twitter: { card: "summary_large_image", title: "Clarity", description: "Your statement data. Your device. Your budget rules.", images: ["/og-local.png"] },
     icons: { icon: "/favicon.svg", shortcut: "/favicon.svg" },
   };
 }
